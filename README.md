@@ -115,7 +115,3 @@ ThunderJS Inspector uses centralized server-side error handling and frontend fee
 - support multi-workspace scanning
 - add plugin-based validation rules
 - integrate dependency risk scoring and security recommendations
-
-## License
-
-MIT
