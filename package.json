@@ -1,0 +1,32 @@
+{
+  "name": "thunder-js-inspector",
+  "version": "1.0.0",
+  "description": "A production-quality cross-platform CLI for inspecting Node.js workspaces, analyzing environment state, managing source files, and generating actionable JSON reports.",
+  "main": "src/server.js",
+  "bin": {
+    "thunder-inspector": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "serve": "node src/server.js",
+    "cli": "node src/cli.js",
+    "lint": "node -e \"console.log('No lint configured yet')\""
+  },
+  "keywords": [
+    "cli",
+    "inspector",
+    "nodejs",
+    "workspace",
+    "system-info",
+    "scan",
+    "report"
+  ],
+  "author": "Janmejai Singh",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "ora": "^5.4.1",
+    "ws": "^8.13.0",
+    "uuid": "^9.0.0"
+  }
+}

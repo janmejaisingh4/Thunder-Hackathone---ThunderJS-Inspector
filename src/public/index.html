@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThunderJS Inspector</title>
+  <link rel="stylesheet" href="/assets/styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="topbar">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme" aria-pressed="false">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-label">Dark</span>
+      </button>
+    </div>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">ThunderJS Inspector</p>
+        <h1>Workspace intelligence, reimagined.</h1>
+        <p class="hero-copy">Monitor system health, inspect environment variables, manage source files, and generate polished reports from a minimal frontend interface.</p>
+      </div>
+      <div class="hero-actions">
+        <div class="hero-badge">Productive design for modern teams</div>
+      </div>
+    </header>
+
+    <aside class="devices-panel panel" id="devices-panel" aria-live="polite">
+      <h3>Connected Devices</h3>
+      <ul id="devices-list" class="devices-list">
+        <li class="muted">No devices connected</li>
+      </ul>
+    </aside>
+
+    <main class="layout-grid">
+      <section class="panel panel--light">
+        <h2>Quick actions</h2>
+        <div class="button-grid">
+          <button data-action="system">System Info</button>
+          <button data-action="env">Environment</button>
+          <button data-action="scan">Project Scan</button>
+          <button data-action="deps">Dependencies</button>
+          <button data-action="score">Health Score</button>
+          <button data-action="report">Generate Report</button>
+        </div>
+      </section>
+
+      <section class="panel panel--contrast" id="result-panel">
+        <div class="result-header">
+          <div>
+            <p class="eyebrow">Live workspace insights</p>
+            <h2 id="result-title">Ready to inspect</h2>
+          </div>
+          <div id="status-pill" class="status-pill">Idle</div>
+        </div>
+        <div id="output" class="output"></div>
+      </section>
+
+      <section class="panel panel--light span-2">
+        <h2>File manager</h2>
+        <form id="crud-form" class="crud-form">
+          <label>
+            Path
+            <input id="crud-path" type="text" placeholder="src/example.js" />
+          </label>
+          <label>
+            Content
+            <textarea id="crud-content" rows="6" placeholder="Enter file contents here..."></textarea>
+          </label>
+          <div class="button-grid button-grid--small">
+            <button type="button" data-action="create">Create</button>
+            <button type="button" data-action="read">Read</button>
+            <button type="button" data-action="update">Update</button>
+            <button type="button" data-action="delete">Delete</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
